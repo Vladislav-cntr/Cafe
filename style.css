@@ -1,0 +1,74 @@
+:root {
+    --orange: #FF8A00;
+    --white: #FFFFFF;
+    --blue: #805ac7;
+    --dark: #311F09;
+    --green: #3FA72F;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.cafe {
+    padding-block: 30px;
+}
+
+.cafe__container{
+    max-width: 1069px;
+    margin-inline: auto;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.cafe__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cafe__list {
+    display: flex;
+    gap: 45px;
+}
+
+.cafe__list-link.active {
+    color: var(--green); 
+    padding-bottom: 10px;
+}
+
+.cafe__list-link {
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 0px;
+    color: var(--dark);
+}
+
+.cafe__button {
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0px;
+    padding: 18px 40px;
+    color: var(--white);
+    border-radius: 134px;
+    transition: 1.6s;
+}
+
+.cafe__button {
+    background: var(--green);
+}
+
+.cafe__button:hover {
+    opacity: 0%;
+}
